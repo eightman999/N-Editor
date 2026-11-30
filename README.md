@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # NavalDesignSystem (NDS)
 
 [![Python Version](https://img.shields.io/badge/python-3.x-blue.svg)](https://www.python.org/)
@@ -222,3 +224,7 @@ data/
 まとめ
 この同期機能により、複数のPC間でのデータ共有、チームでのMOD制作、データのバックアップが簡単に実現できます。
 何か問題が発生した場合は、デバッグメニューから状態を確認し、必要に応じて強制同期を実行してください。
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
